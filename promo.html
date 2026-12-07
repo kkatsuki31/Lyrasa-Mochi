@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrasa Mochi</title>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="bg-white px-5 md:px-8 lg:px-16 py-5 sticky top-0 z-50 shadow-sm">
+
+    <div class="flex justify-between items-center">
+
+        <!-- LOGO -->
+        <div class="flex items-center gap-2 shrink-0">
+            <img src="assets/logo_mochi.jpeg"
+                alt="Logo Lyrasa Mochi"
+                class="h-9 md:h-10 w-auto">
+
+            <h1 class="text-xl md:text-2xl font-bold whitespace-nowrap">
+                <span class="text-[#B30008]">Lyrasa Mochi.</span>
+            </h1>
+        </div>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm">
+            <a href="index.html" class="hover:text-[#B30008]">Home</a>
+            <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+            <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+            <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+            <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+            <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+            <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+        </div>
+
+        <!-- BUTTON DESKTOP -->
+        <a href="produk.html"
+            class="hidden lg:block bg-[#769F13] text-white px-5 py-3 rounded-full text-sm hover:bg-[#638610]">
+            Belanja Sekarang
+        </a>
+
+        <!-- BUTTON TABLET -->
+        <a href="produk.html"
+            class="hidden md:block lg:hidden bg-[#769F13] text-white px-4 py-2.5 rounded-full text-xs">
+            Belanja
+        </a>
+
+        <!-- HAMBURGER HP -->
+        <button onclick="toggleMenu()"
+            class="md:hidden text-[#B30008] text-3xl font-bold">
+            ☰
+        </button>
+
+    </div>
+
+    <!-- MENU HP DAN TABLET -->
+    <div id="mobileMenu"
+        class="hidden lg:hidden flex-col gap-4 mt-5 pt-5 border-t text-sm">
+
+        <a href="index.html" class="hover:text-[#B30008]">Home</a>
+        <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+        <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+        <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+        <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+        <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+        <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+
+        <a href="produk.html"
+            class="bg-[#769F13] text-white px-5 py-3 rounded-full text-center">
+            Belanja Sekarang
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- JAVASCRIPT MENU -->
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('hidden');
+        menu.classList.toggle('flex');
+    }
+</script>
+    <!-- PAKET PROMO -->
+    <section id="promo" class="px-5 md:px-16 py-16 bg-gradient-to-br from-yellow-200 to-green-200">
+
+        <div class="text-center mb-10">
+            <p class="text-[#9D174D] font-bold text-sm mb-3">SPECIAL OFFERS</p>
+            <h2 class="text-3xl font-bold">Paket Promo Lyrasa Mochi</h2>
+            <p class="text-gray-500 mt-2">
+                Nikmati mochi favoritmu dengan harga spesial!
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+            <!-- PROMO 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden hover:shadow-xl transition">
+                <img src="assets/Paket Mochi Justfriend.png" 
+                    alt="Paket Mochi Hemat"
+                    class="w-full h-72 object-cover rounded-xl">
+
+                    <div class="p-6 text-center">
+                        <h3 class="text-xl font-bold">Paket Mochi Justfriend</h3>
+                        <p class="text-gray-500 text-sm mt-2">
+                            Isi 2 Mochi
+                            Dengan varian MAREBEAN Mochi & STRACOLA Mochi.
+                        </p>
+
+                        <p class="text-gray-400 line-through mt-4">Rp40.000</p>
+                        <p class="text-2xl font-bold text-[#B30008]">Rp35.000</p>
+
+                        <a href="produk.html"
+                            class="block mt-5 bg-[#B30008] text-white py-3 rounded-full">
+                            Pesan Sekarang
+                        </a>
+                    </div>
+            </div>
+
+            <!-- PROMO 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden hover:shadow-xl transition">
+                <img src="assets/Paket Mochi Bestie (1).png"
+                    alt="Paket Mochi Bestie"
+                    class="w-full h-72 object-cover rounded-xl">
+
+                <div class="p-6 mt7 text-center">
+                    <h3 class="text-xl font-bold">Paket Mochi Bestie</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Isi 2 Mochi
+                        Dengan varian BEVACHO Mochi & BLUCHO BLAST Mochi.
+                    </p>
+
+                    <p class="text-gray-400 line-through mt-4">Rp35.000</p>
+                    <p class="text-2xl font-bold text-[#F57D44]">Rp30.000</p>
+
+                    <a href="produk.html"
+                        class="block mt-5 bg-[#F57D44] text-white py-3 rounded-full">
+                        Pesan Sekarang
+                    </a>
+                </div>
+            </div>
+
+            <!-- PROMO 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden hover:shadow-xl transition">
+                <img src="assets/Paket Mochi Family.png"
+                    alt="Paket Mochi Family"
+                    class="w-full h-72 object-cover rounded-xl">
+
+                <div class="p-6 text-center">
+                    <h3 class="text-xl font-bold">Paket Mochi Family</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Isi 3 Mochi
+                        Dengan varian MAREBEAN Mochi, TROMACUHNK Mochi & STRACOLA Mochi.
+                    </p>
+
+                    <p class="text-gray-400 line-through mt-4">Rp55.000</p>
+                    <p class="text-2xl font-bold text-[#769F13]">Rp50.000</p>
+
+                    <a href="produk.html"
+                        class="block mt-5 bg-[#769F13] text-white py-3 rounded-full">
+                        Pesan Sekarang
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-[#043927] text-white px-8 md:px-16 pt-14 pb-8">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12">
+
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="assets/logo_mochi.jpeg" alt="Logo Lyrasa Mochi" class="h-11 w-11 rounded-full object-cover bg-white p-0.5 shadow-sm">
+                    <h2 class="text-2xl font-bold text-white">
+                        Lyrasa Mochi<span class="text-[#769F13]">.</span>
+                    </h2>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Mochi kenyal lembut &amp; chewy cookie lumer yang dibuat fresh setiap hari untuk menemani hari manismu.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Jam Buka &amp; Lokasi</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                    <p>Hari: Senin – Minggu</p>
+                    <p>Jam: 09.00 – 20.00 WIB</p>
+                    <p>Alamat: Jl. Melati Manis No. 18, Sumedang</p>
+                    <p>Batch fresh setiap pagi &amp; order maks. jam 14.00 WIB</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Kontak &amp; Info</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                  <a href="https://wa.me/6287727100577"> WhatsApp: 0877-2710-0577 </a>
+                    <a href="https://www.instagram.com/lyrasamochi/">Instagram: @lyrasamochi</a>
+                    <p>Email: halo@lyrasamochi.com</p>
+                    <p>Pengiriman: Instant &amp; Same Day (area sekitar)</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-white/15 pt-6 text-center">
+            <p class="text-sm text-gray-300">
+                &copy; 2026 Lyrasa Mochi. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+</body>
+</html>

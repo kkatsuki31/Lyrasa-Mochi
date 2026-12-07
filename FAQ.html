@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAQ - Lyrasa Mochi</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#F9F9F6] text-[#3B251F] font-['DM_Sans']">
+
+    <!-- NAVBAR -->
+    <!-- NAVBAR -->
+<nav class="bg-white px-5 md:px-8 lg:px-16 py-5 sticky top-0 z-50 shadow-sm">
+
+    <div class="flex justify-between items-center">
+
+        <!-- LOGO -->
+        <div class="flex items-center gap-2 shrink-0">
+            <img src="assets/logo_mochi.jpeg"
+                alt="Logo Lyrasa Mochi"
+                class="h-9 md:h-10 w-auto">
+
+            <h1 class="text-xl md:text-2xl font-bold whitespace-nowrap">
+                <span class="text-[#B30008]">Lyrasa Mochi.</span>
+            </h1>
+        </div>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm">
+            <a href="index.html" class="hover:text-[#B30008]">Home</a>
+            <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+            <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+            <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+            <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+            <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+            <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+        </div>
+
+        <!-- BUTTON DESKTOP -->
+        <a href="produk.html"
+            class="hidden lg:block bg-[#769F13] text-white px-5 py-3 rounded-full text-sm hover:bg-[#638610]">
+            Belanja Sekarang
+        </a>
+
+        <!-- BUTTON TABLET -->
+        <a href="produk.html"
+            class="hidden md:block lg:hidden bg-[#769F13] text-white px-4 py-2.5 rounded-full text-xs">
+            Belanja
+        </a>
+
+        <!-- HAMBURGER HP -->
+        <button onclick="toggleMenu()"
+            class="md:hidden text-[#B30008] text-3xl font-bold">
+            ☰
+        </button>
+
+    </div>
+
+    <!-- MENU HP DAN TABLET -->
+    <div id="mobileMenu"
+        class="hidden lg:hidden flex-col gap-4 mt-5 pt-5 border-t text-sm">
+
+        <a href="index.html" class="hover:text-[#B30008]">Home</a>
+        <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+        <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+        <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+        <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+        <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+        <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+
+        <a href="produk.html"
+            class="bg-[#769F13] text-white px-5 py-3 rounded-full text-center">
+            Belanja Sekarang
+        </a>
+
+    </div>
+
+</nav>
+
+<!-- JAVASCRIPT MENU -->
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('hidden');
+        menu.classList.toggle('flex');
+    }
+</script>
+
+    <!-- ==================== SECTION FAQ ==================== -->
+    <section id="faq" class="bg-gradient-to-br from-yellow-200 to-green-300 px-8 md:px-16 py-20">
+        <div class="max-w-3xl mx-auto">
+
+            <div class="text-center mb-12">
+                <span class="inline-block bg-[#eee5d9] text-[#769F13] text-xs font-bold px-4 py-1.5 rounded-full mb-3">
+                    GOT QUESTIONS?
+                </span>
+                <h2 class="text-3xl md:text-4xl font-bold text-[#3B251F]">Frequently Asked Questions</h2>
+                <p class="text-gray-600 text-sm mt-3">Semua informasi yang perlu kamu tahu sebelum memesan.</p>
+            </div>
+
+            <div class="flex flex-col gap-6">
+
+                <div class="bg-white rounded-xl overflow-hidden border border-[#e6ddd2] shadow-sm">
+                    <button class="faq-btn w-full px-7 py-6 text-left flex justify-between items-center gap-4 font-bold text-base md:text-lg hover:text-[#B30008] transition">
+                        <span>Berapa lama ketahanan produk dan bagaimana cara menyimpannya?</span>
+                        <span class="faq-icon text-[#769F13] text-2xl font-normal shrink-0 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-7 pb-6 pt-4 text-sm text-gray-600 leading-relaxed border-t border-[#f3ece4]">
+                            Karena dibuat fresh setiap hari tanpa pengawet, produk paling nikmat disantap pada hari yang sama. Jika disimpan dalam wadah tertutup rapat, tahan hingga <strong>1 hari di suhu ruang</strong> dan maksimal <strong>3 hari di dalam kulkas</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden border border-[#e6ddd2] shadow-sm">
+                    <button class="faq-btn w-full px-7 py-6 text-left flex justify-between items-center gap-4 font-bold text-base md:text-lg hover:text-[#B30008] transition">
+                        <span>Apakah semua produk 100% Halal?</span>
+                        <span class="faq-icon text-[#769F13] text-2xl font-normal shrink-0 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-7 pb-6 pt-4 text-sm text-gray-600 leading-relaxed border-t border-[#f3ece4]">
+                            <strong>Ya, 100% Halal!</strong> Seluruh bahan baku yang kami gunakan bersertifikat halal serta bebas alkohol dan gelatin non-halal.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden border border-[#e6ddd2] shadow-sm">
+                    <button class="faq-btn w-full px-7 py-6 text-left flex justify-between items-center gap-4 font-bold text-base md:text-lg hover:text-[#B30008] transition">
+                        <span>Bagaimana cara pengiriman yang tersedia?</span>
+                        <span class="faq-icon text-[#769F13] text-2xl font-normal shrink-0 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-7 pb-6 pt-4 text-sm text-gray-600 leading-relaxed border-t border-[#f3ece4]">
+                            Untuk menjaga kualitas tetap prima, pengiriman hanya melayani area sekitar menggunakan kurir <strong>Instant</strong> atau <strong>Same Day</strong>, maupun <i>pick-up</i> langsung sesuai jadwal yang disepakati.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden border border-[#e6ddd2] shadow-sm">
+                    <button class="faq-btn w-full px-7 py-6 text-left flex justify-between items-center gap-4 font-bold text-base md:text-lg hover:text-[#B30008] transition">
+                        <span>Apakah bisa dikirim ke luar kota?</span>
+                        <span class="faq-icon text-[#769F13] text-2xl font-normal shrink-0 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-7 pb-6 pt-4 text-sm text-gray-600 leading-relaxed border-t border-[#f3ece4]">
+                            Mohon maaf, untuk saat ini <strong>belum bisa dikirim ke luar kota</strong>. Produk kami tidak memakai bahan pengawet dan teksturnya sensitif terhadap perubahan suhu, sehingga berisiko basi atau berubah tekstur jika terlalu lama di perjalanan.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl overflow-hidden border border-[#e6ddd2] shadow-sm">
+                    <button class="faq-btn w-full px-7 py-6 text-left flex justify-between items-center gap-4 font-bold text-base md:text-lg hover:text-[#B30008] transition">
+                        <span>Bisa pesan varian rasa campur atau untuk hampers acara spesial?</span>
+                        <span class="faq-icon text-[#769F13] text-2xl font-normal shrink-0 transition-transform duration-300">+</span>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <p class="px-7 pb-6 pt-4 text-sm text-gray-600 leading-relaxed border-t border-[#f3ece4]">
+                            <strong>Bisa banget!</strong> Kami menyediakan pilihan mix box dan paket gift box lengkap dengan kartu ucapan custom. Hubungi admin minimal H-7 untuk pemesanan hampers atau jumlah banyak.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SCRIPT ACCORDION FAQ -->
+    <script>
+        const faqButtons = document.querySelectorAll('.faq-btn');
+
+        faqButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const content = btn.nextElementSibling;
+                const icon = btn.querySelector('.faq-icon');
+                const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+                document.querySelectorAll('.faq-content').forEach(item => {
+                    item.style.maxHeight = '0px';
+                });
+                document.querySelectorAll('.faq-icon').forEach(ic => {
+                    ic.style.transform = 'rotate(0deg)';
+                });
+
+                if (!isOpen) {
+                    content.style.maxHeight = content.scrollHeight + 'px';
+                    icon.style.transform = 'rotate(45deg)';
+                }
+            });
+        });
+    </script>
+
+    <footer class="bg-[#043927] text-white px-8 md:px-16 pt-14 pb-8">
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12">
+
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="assets/logo_mochi.jpeg" alt="Logo Lyrasa Mochi" class="h-11 w-11 rounded-full object-cover bg-white p-0.5 shadow-sm">
+                    <h2 class="text-2xl font-bold text-white">
+                        Lyrasa Mochi<span class="text-[#769F13]">.</span>
+                    </h2>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Mochi kenyal lembut &amp; chewy cookie lumer yang dibuat fresh setiap hari untuk menemani hari manismu.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Jam Buka &amp; Lokasi</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                    <p>Hari: Senin – Minggu</p>
+                    <p>Jam: 09.00 – 20.00 WIB</p>
+                    <p>Alamat: Jl. Melati Manis No. 18, Sumedang</p>
+                    <p>Batch fresh setiap pagi &amp; order maks. jam 14.00 WIB</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Kontak &amp; Info</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                  <a href="https://wa.me/6287727100577"> WhatsApp: 0877-2710-0577 </a>
+                    <a href="https://www.instagram.com/lyrasamochi/">Instagram: @lyrasamochi</a>
+                    <p>Email: halo@lyrasamochi.com</p>
+                    <p>Pengiriman: Instant &amp; Same Day (area sekitar)</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-white/15 pt-6 text-center">
+            <p class="text-sm text-gray-300">
+                &copy; 2026 Lyrasa Mochi. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami - Lyrasa Mochi</title>
+  
+  <!-- Google Fonts: DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Konfigurasi Font Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"DM Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-orange-50/40 text-gray-800 antialiased font-sans">
+
+<nav class="bg-white px-5 md:px-8 lg:px-16 py-5 sticky top-0 z-50 shadow-sm">
+
+    <div class="flex justify-between items-center">
+
+        <!-- LOGO -->
+        <div class="flex items-center gap-2 shrink-0">
+            <img src="assets/logo_mochi.jpeg"
+                alt="Logo Lyrasa Mochi"
+                class="h-9 md:h-10 w-auto">
+
+            <h1 class="text-xl md:text-2xl font-bold whitespace-nowrap">
+                <span class="text-[#B30008]">Lyrasa Mochi.</span>
+            </h1>
+        </div>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden lg:flex items-center gap-5 xl:gap-7 text-sm">
+            <a href="index.html" class="hover:text-[#B30008]">Home</a>
+            <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+            <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+            <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+            <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+            <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+            <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+        </div>
+
+        <!-- BUTTON DESKTOP -->
+        <a href="produk.html"
+            class="hidden lg:block bg-[#769F13] text-white px-5 py-3 rounded-full text-sm hover:bg-[#638610]">
+            Belanja Sekarang
+        </a>
+
+        <!-- BUTTON TABLET -->
+        <a href="produk.html"
+            class="hidden md:block lg:hidden bg-[#769F13] text-white px-4 py-2.5 rounded-full text-xs">
+            Belanja
+        </a>
+
+        <!-- HAMBURGER HP -->
+        <button onclick="toggleMenu()"
+            class="md:hidden text-[#B30008] text-3xl font-bold">
+            ☰
+        </button>
+
+    </div>
+
+    <!-- MENU HP DAN TABLET -->
+    <div id="mobileMenu"
+        class="hidden lg:hidden flex-col gap-4 mt-5 pt-5 border-t text-sm">
+
+        <a href="index.html" class="hover:text-[#B30008]">Home</a>
+        <a href="produk.html" class="hover:text-[#B30008]">Produk</a>
+        <a href="promo.html" class="hover:text-[#B30008]">Promo</a>
+        <a href="cara-pemesanan.html" class="hover:text-[#B30008]">Cara Pemesanan</a>
+        <a href="tentang.html" class="hover:text-[#B30008]">Tentang</a>
+        <a href="testimoni.html" class="hover:text-[#B30008]">Testimoni</a>
+        <a href="FAQ.html" class="hover:text-[#B30008]">FAQ</a>
+
+        <a href="produk.html"
+            class="bg-[#769F13] text-white px-5 py-3 rounded-full text-center">
+            Belanja Sekarang
+        </a>
+
+    </div>
+
+</nav>
+
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('hidden');
+        menu.classList.toggle('flex');
+    }
+</script>
+
+  <!-- Section Tentang Kami -->
+  <section id="tentang-kami" class="pt-10 pb-6 sm:pt-16 sm:pb-8 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-yellow-200 to-green-200">
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-rose-100 p-6 sm:p-10 lg:p-12 text-center">
+      
+      <span class="inline-block bg-rose-100 text-rose-700 text-xs font-semibold tracking-wider uppercase px-4 py-1.5 rounded-full mb-4">
+        Tentang Kami
+      </span>
+
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-5 sm:mb-6">
+        Mengenal Lyrasa Mochi
+      </h2>
+
+      <div class="space-y-4 text-gray-600 text-sm sm:text-base lg:text-lg leading-relaxed max-w-2xl mx-auto text-justify">
+        <p>
+          <strong class="font-semibold text-gray-900">Lyrasa Mochi</strong> adalah usaha kuliner lokal yang menghadirkan mochi lembut dengan cita rasa autentik dan sentuhan modern. Berawal dari kecintaan kami terhadap camilan manis yang berkualitas, setiap butir mochi dibuat secara <em class="italic">homemade</em> setiap hari menggunakan bahan-bahan pilihan terbaik tanpa pengawet.
+        </p>
+        <p>
+          Dengan tekstur kulit yang kenyal sempurna dan isian yang melimpah, Lyrasa Mochi hadir untuk menemani momen santai, hadiah spesial, hingga bingkisan acara istimewa Anda. Bagi kami, setiap gigitan bukan sekadar camilan, melainkan rasa bahagia yang siap dibagikan.
+        </p>
+      </div>
+
+      <!-- Keunggulan / Highlight Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mt-8 sm:mt-10">
+        <div class="bg-rose-50/70 border border-rose-100 rounded-xl p-5 transition hover:shadow-md">
+          <h3 class="text-rose-700 font-bold text-base sm:text-lg mb-1">100% Homemade</h3>
+          <p class="text-gray-600 text-xs sm:text-sm">Dibuat segar setiap hari</p>
+        </div>
+
+        <div class="bg-rose-50/70 border border-rose-100 rounded-xl p-5 transition hover:shadow-md">
+          <h3 class="text-rose-700 font-bold text-base sm:text-lg mb-1">Bahan Pilihan</h3>
+          <p class="text-gray-600 text-xs sm:text-sm">Tanpa bahan pengawet</p>
+        </div>
+
+        <div class="bg-rose-50/70 border border-rose-100 rounded-xl p-5 transition hover:shadow-md">
+          <h3 class="text-rose-700 font-bold text-base sm:text-lg mb-1">Isian Melimpah</h3>
+          <p class="text-gray-600 text-xs sm:text-sm">Kenyal & lumer di mulut</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Section Tim Developer -->
+  <section id="our-team" class="pt-6 pb-12 sm:pt-8 sm:pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-green-200 to-yellow-200">
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-sm border border-rose-100 p-6 sm:p-10 lg:p-12 text-center">
+      
+      <!-- Badge -->
+      <span class="inline-block bg-rose-100 text-rose-700 text-xs font-semibold tracking-wider uppercase px-4 py-1.5 rounded-full mb-4">
+        Our Team
+      </span>
+
+      <!-- Judul -->
+      <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 mb-3">
+        Tim Developer Kami
+      </h2>
+      <p class="text-gray-600 text-sm sm:text-base max-w-xl mx-auto mb-8 sm:mb-10">
+        Orang-orang di balik pengembangan platform digital Lyrasa Mochi untuk memberikan pengalaman pemesanan terbaik bagi Anda.
+      </p>
+
+      <!-- Grid 3 Developer -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 sm:gap-6">
+        
+        <!-- Developer 1 -->
+        <div class="bg-rose-50/40 border border-rose-100 rounded-xl p-6 transition hover:-translate-y-1 hover:shadow-md flex flex-col items-center">
+          <img 
+            src="assets/alya.jpeg" 
+            alt="Foto Alya Fani Nur Fadillah" 
+            class="w-20 h-20 sm:w-24 sm:h-24 rounded-full mb-4 object-cover border-4 border-white shadow-sm"
+          >
+          <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1.5">Alya Fani Nur Fadillah</h3>
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+            Bertanggung jawab merancang tampilan FAQ, Testimoni & Footer.
+          </p>
+        </div>
+
+        <!-- Developer 2 -->
+        <div class="bg-rose-50/40 border border-rose-100 rounded-xl p-6 transition hover:-translate-y-1 hover:shadow-md flex flex-col items-center">
+          <img 
+            src="assets/lely.jpeg" 
+            alt="Foto Lely Juliantini" 
+            class="w-20 h-20 sm:w-24 sm:h-24 rounded-full mb-4 object-cover border-4 border-white shadow-sm"
+          >
+          <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1.5">Lely Juliantini</h3>
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+            Bertanggung jawab merancang tampilan Home, Produk & Promo.
+          </p>
+        </div>
+
+        <!-- Developer 3 -->
+        <div class="bg-rose-50/40 border border-rose-100 rounded-xl p-6 transition hover:-translate-y-1 hover:shadow-md flex flex-col items-center">
+          <img 
+            src="assets/raysa.jpeg" 
+            alt="Foto Raysa Putri Bustomi" 
+            class="w-20 h-20 sm:w-24 sm:h-24 rounded-full mb-4 object-cover border-4 border-white shadow-sm"
+          >
+          <h3 class="text-base sm:text-lg font-bold text-gray-900 mb-1.5">Raysa Putri Bustomi</h3>
+          <p class="text-gray-500 text-xs sm:text-sm leading-relaxed">
+            Bertanggung jawab merancang tampilan Cara Pemesanan & Tentang Kami.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-[#043927] text-white px-8 md:px-16 pt-14 pb-8">
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-10 pb-12">
+
+            <div>
+                <div class="flex items-center gap-3 mb-4">
+                    <img src="assets/logo_mochi.jpeg" alt="Logo Lyrasa Mochi" class="h-11 w-11 rounded-full object-cover bg-white p-0.5 shadow-sm">
+                    <h2 class="text-2xl font-bold text-white">
+                        Lyrasa Mochi<span class="text-[#769F13]">.</span>
+                    </h2>
+                </div>
+                <p class="text-gray-300 text-sm leading-relaxed">
+                    Mochi kenyal lembut &amp; chewy cookie lumer yang dibuat fresh setiap hari untuk menemani hari manismu.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Jam Buka &amp; Lokasi</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                    <p>Hari: Senin – Minggu</p>
+                    <p>Jam: 09.00 – 20.00 WIB</p>
+                    <p>Alamat: Jl. Melati Manis No. 18, Sumedang</p>
+                    <p>Batch fresh setiap pagi &amp; order maks. jam 14.00 WIB</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4 text-white">Kontak &amp; Info</h3>
+                <div class="flex flex-col gap-2.5 text-sm text-gray-300">
+                  <a href="https://wa.me/6287727100577"> WhatsApp: 0877-2710-0577 </a>
+                    <a href="https://www.instagram.com/lyrasamochi/">Instagram: @lyrasamochi</a>
+                    <p>Email: halo@lyrasamochi.com</p>
+                    <p>Pengiriman: Instant &amp; Same Day (area sekitar)</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-white/15 pt-6 text-center">
+            <p class="text-sm text-gray-300">
+                &copy; 2026 Lyrasa Mochi. All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+</body>
+</html>
